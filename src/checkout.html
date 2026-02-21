@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>بيانات الشحن - برهوم ستور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">برهوم<span> ستور</span></div>
+        <ul>
+            <li><a href="index.html">العودة للمتجر</a></li>
+        </ul>
+    </nav>
+
+    <section class="checkout-container">
+        <div class="form-card">
+            <h2>📦 تفاصيل الاستلام</h2>
+            <p>يرجى ملء بياناتك بدقة لضمان وصول الطلب إليك</p>
+            
+            <form id="orderForm" onsubmit="processFinalOrder(event)">
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>الاسم</label>
+                        <input type="text" id="firstName" required placeholder="اسمه">
+                    </div>
+                    <div class="input-group">
+                        <label>اللقب</label>
+                        <input type="text" id="lastName" required placeholder="لقبه">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>رقم الهاتف</label>
+                    <input type="tel" id="phone" required placeholder="05/06/07xxxxxxxx">
+                </div>
+
+                <div class="input-group">
+                    <label>الولاية</label>
+                    <select id="province" required>
+                        <option value="" disabled selected>اختر ولايتك</option>
+                        <option value="1">أدرار</option>
+                        <option value="2">الشلف</option>
+                        <option value="16">الجزائر العاصمة</option>
+                        <option value="31">وهران</option>
+                        <option value="25">قسنطينة</option>
+                        </select>
+                </div>
+
+                <div class="input-group">
+                    <label>العنوان بالتفصيل</label>
+                    <textarea id="address" rows="3" placeholder="اسم الشارع، رقم الدار..."></textarea>
+                </div>
+
+                <div class="order-summary-mini">
+                    <p>طريقة الدفع: <strong>الدفع عند الاستلام (COD)</strong></p>
+                </div>
+
+                <button type="submit" class="confirm-btn">تأكيد الطلب النهائي 🚀</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

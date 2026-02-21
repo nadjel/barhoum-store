@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - برهوم ستور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">برهوم<span> ستور</span></div>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+        <div class="cart-icon" onclick="window.location.href='cart.html'">🛒 <span id="cart-count">0</span></div>
+    </nav>
+
+    <section class="contact-section">
+        <h1>تواصل معنا</h1>
+        <p>لديك استفسار عن قطعة معينة؟ نحن هنا لمساعدتك.</p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>معلومات التواصل</h3>
+                <p>📍 الموقع: باتنة . بجانب المركز الاسلامي</p>
+                <p>📞 الهاتف: 0698842490</p>
+                <p>📧 الإيميل: senaninanino@gmail.com</p>
+            </div>
+
+            <form id="contact-form" onsubmit="handleContact(event)">
+                <div class="input-group">
+                    <label>الاسم بالكامل</label>
+                    <input type="text" id="userName" placeholder="أدخل اسمك" required>
+                </div>
+                <div class="input-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" id="userEmail" placeholder="email@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>رسالتك</label>
+                    <textarea id="userMessage" rows="5" placeholder="كيف يمكننا مساعدتك؟" required></textarea>
+                </div>
+                <button type="submit">إرسال الرسالة</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

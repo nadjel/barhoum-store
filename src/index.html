@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برهوم ستور - عالم الكمبيوتر</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <nav>
+    <div class="logo">برهوم<span> ستور</span></div>
+    <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="products.html">المنتجات</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+    <div class="cart-icon" onclick="window.location.href='cart.html'" style="cursor:pointer;">
+    🛒 <span id="cart-count">0</span>
+</div>
+
+</nav>
+
+   <header id="home">
+    <h1>مرحباً بك في عالم الهاردوير</h1>
+    <p>أفضل قطع الكمبيوتر بأعلى جودة وأنسب سعر</p>
+<button class="hero-btn" onclick="animateTransition('products.html')">
+   تصفح كل المنتجات 🚀
+</button>
+    
+    <section id="products">
+        <h2>أحدث القطع</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/4070.jpg" alt="GPU">
+                <h3>بطاقة رسوميات RTX 4070</h3>
+                <p>السعر: 600$</p>
+                <button onclick="addToCart('RTX 4070', 600)">إضافة للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="images/i9.jpg" alt="CPU">
+                <h3>معالج Core i9-13900K</h3>
+                <p>السعر: 550$</p>
+                <button onclick="addToCart('Core i9-13900K', 550)">إضافة للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="images/ram.jpg" alt="RAM">
+                <h3>ذاكرة 32GB DDR5</h3>
+                <p>السعر: 120$</p>
+                <button onclick="addToCart('32GB DDR5', 120)">إضافة للسلة</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

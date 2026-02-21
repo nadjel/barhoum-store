@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جميع المنتجات - برهوم ستور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">برهوم<span> ستور</span></div>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+        </ul>
+<div class="cart-icon" onclick="window.location.href='cart.html'">
+            🛒 <span id="cart-count">0</span>
+        </div>
+   
+    </nav>
+
+    <section id="all-products">
+        <h1 style="margin-top: 40px;">معرض المنتجات الكامل</h1>
+
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/4090.jpg" alt="GPU">
+                <h3>RTX 4090 24GB</h3>
+                <p>السعر: 1600$</p>
+                <button onclick="addToCart('RTX 4090', 1600)">إضافة للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="images/g7.jpg" alt="Monitor">
+                <h3>شاشة Samsung Odyssey G7</h3>
+                <p>السعر: 700$</p>
+                <button onclick="addToCart('Samsung Odyssey G7', 700)">إضافة للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="images/razer.jpg" alt="Keyboard">
+                <h3>لوحة مفاتيح Razer BlackWidow</h3>
+                <p>السعر: 150$</p>
+                <button onclick="addToCart('Razer BlackWidow', 150)">إضافة للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="images/h7 case.jpg" alt="Case">
+                <h3>كيس NZXT H7 Flow</h3>
+                <p>السعر: 130$</p>
+                <button onclick="addToCart('NZXT H7 Flow', 130)">إضافة للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="images/850w.jpg" alt="PSU">
+                <h3>بور سبلاي Corsair 850W</h3>
+                <p>السعر: 140$</p>
+                <button onclick="addToCart('Corsair 850W', 140)">إضافة للسلة</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
